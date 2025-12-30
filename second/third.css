@@ -1,0 +1,45 @@
+body{
+   
+    background: url(image.png); /* Romantic pink background */
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+}
+
+.video1{
+    width: 750px;
+    height: 750px;
+    border: 4px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.video1 video{
+    width: 100%;
+    height: 100%;
+}
+a{
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: underline ;
+    font-size: 30px;
+    font-family: fantasy;
+    color: red;
+    align-self: center;
+}
+    
+   
+.click{
+    width: 250px;
+    height: 100px;
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 180px;
+    border-radius: 10px 10px 10px 10px;
+
+}

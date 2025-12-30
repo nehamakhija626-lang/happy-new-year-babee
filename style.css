@@ -1,0 +1,43 @@
+body{
+    background-color: pink;
+   
+}
+
+.first{
+    width: 500px;
+    height: 500px;
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+
+img{
+    width: 100%;
+    height: 100%;
+    align-self: center;
+}
+a{
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: underline ;
+    font-size: 30px;
+    font-family: fantasy;
+    color: red;
+    align-self: center;
+}
+    
+   
+.click{
+    width: 250px;
+    height: 100px;
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 180px;
+    border-radius: 10px 10px 10px 10px;
+
+}
